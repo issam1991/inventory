@@ -1,5 +1,5 @@
 {
-  "name": "4Tek Inventory-backend",
+  "name": "Inventory-backend",
   "version": "1.0.0",
   "private": true,
   "type": "commonjs",
@@ -9,6 +9,7 @@
     "dev": "nodemon server.js"
   },
   "dependencies": {
+    "bcrypt": "^5.1.1",
     "better-sqlite3": "^9.4.0",
     "cors": "^2.8.5",
     "express": "^4.19.2"
